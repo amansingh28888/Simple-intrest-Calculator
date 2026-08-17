@@ -1,0 +1,9 @@
+loan = int(input("Enter loan amount: "))
+rate = float(input("Enter interest rate (%): "))
+time = int(input("Enter loan period (years): "))
+
+interest = (loan * rate * time) / 100
+total = loan + interest
+
+print("Interest =", interest)
+print("Total amount to repay =", total)
